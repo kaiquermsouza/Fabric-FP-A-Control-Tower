@@ -1,0 +1,41 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Ambientes virtuais
+.env
+.venv/
+env/
+venv/
+
+# Distribuição / build
+build/
+dist/
+*.egg-info/
+
+# Ferramentas / IDE
+.vscode/
+.idea/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Sistema operacional
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Credenciais e segredos
+*.pem
+*.key
+credentials.json
+secrets*.json
+
+# Arquivos temporários
+*.tmp
+*.bak
+~$*

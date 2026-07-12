@@ -1,0 +1,61 @@
+﻿product_id,product_name,category,subcategory,unit,standard_price,standard_cost,active_flag
+P0001,Torre Leve 01,Torres,Torre Leve,UN,35026.19,25953.75,1
+P0002,Torre Leve 02,Torres,Torre Leve,UN,85380.59,60671.67,1
+P0003,Torre Leve 03,Torres,Torre Leve,UN,92194.32,57175.42,1
+P0004,Torre Leve 04,Torres,Torre Leve,UN,94710.55,70280.81,1
+P0005,Torre Leve 05,Torres,Torre Leve,UN,50657.83,35758.64,1
+P0006,Torre Leve 06,Torres,Torre Leve,UN,76126.43,48051.34,1
+P0007,Torre Leve 07,Torres,Torre Leve,UN,66379.58,45678.18,1
+P0008,Torre Leve 08,Torres,Torre Leve,UN,50497.58,36150.91,1
+P0009,Torre Média 09,Torres,Torre Média,UN,103919.45,56109.48,1
+P0010,Torre Média 10,Torres,Torre Média,UN,108754.96,62652.49,1
+P0011,Torre Média 11,Torres,Torre Média,UN,69147.3,45663.24,1
+P0012,Torre Média 12,Torres,Torre Média,UN,61003.98,32124.76,1
+P0013,Torre Média 13,Torres,Torre Média,UN,105840.52,59463.66,1
+P0014,Torre Média 14,Torres,Torre Média,UN,45151.39,31764.06,1
+P0015,Torre Média 15,Torres,Torre Média,UN,57332.19,41420.99,1
+P0016,Torre Média 16,Torres,Torre Média,UN,91612.46,53459.7,1
+P0017,Torre Pesada 17,Torres,Torre Pesada,UN,25964.36,19163.11,1
+P0018,Torre Pesada 18,Torres,Torre Pesada,UN,33133.23,22716.71,1
+P0019,Torre Pesada 19,Torres,Torre Pesada,UN,71414.9,49588.92,1
+P0020,Torre Pesada 20,Torres,Torre Pesada,UN,90607.89,60576.6,1
+P0021,Torre Pesada 21,Torres,Torre Pesada,UN,71628.03,50309.7,1
+P0022,Torre Pesada 22,Torres,Torre Pesada,UN,33840.07,19321.57,1
+P0023,Torre Pesada 23,Torres,Torre Pesada,UN,90719.78,53563.44,1
+P0024,Torre Pesada 24,Torres,Torre Pesada,UN,80247.78,50463.81,1
+P0025,Estrutura Solar 25,Estruturas,Estrutura Solar,UN,38262.55,23641.12,1
+P0026,Estrutura Solar 26,Estruturas,Estrutura Solar,UN,50518.32,30113.06,1
+P0027,Estrutura Solar 27,Estruturas,Estrutura Solar,UN,48062.73,27987.45,1
+P0028,Estrutura Solar 28,Estruturas,Estrutura Solar,UN,22330.01,12231.28,1
+P0029,Estrutura Solar 29,Estruturas,Estrutura Solar,UN,18977.3,10390.03,1
+P0030,Estrutura Solar 30,Estruturas,Estrutura Solar,UN,38544.25,26799.95,1
+P0031,Estrutura Solar 31,Estruturas,Estrutura Solar,UN,18553.54,10571.22,1
+P0032,Estrutura Solar 32,Estruturas,Estrutura Solar,UN,35599.32,24444.43,1
+P0033,Estrutura Industrial 33,Estruturas,Estrutura Industrial,UN,63666.6,40789.06,1
+P0034,Estrutura Industrial 34,Estruturas,Estrutura Industrial,UN,24130.93,13106.01,1
+P0035,Estrutura Industrial 35,Estruturas,Estrutura Industrial,UN,19064.7,10911.13,1
+P0036,Estrutura Industrial 36,Estruturas,Estrutura Industrial,UN,18228.17,9537.96,1
+P0037,Estrutura Industrial 37,Estruturas,Estrutura Industrial,UN,38445.7,22417.36,1
+P0038,Estrutura Industrial 38,Estruturas,Estrutura Industrial,UN,63534.81,41124.34,1
+P0039,Estrutura Industrial 39,Estruturas,Estrutura Industrial,UN,47752.79,26218.4,1
+P0040,Estrutura Industrial 40,Estruturas,Estrutura Industrial,UN,57502.29,36393.32,1
+P0041,Estrutura Telecom 41,Estruturas,Estrutura Telecom,UN,57745.02,37651.76,1
+P0042,Estrutura Telecom 42,Estruturas,Estrutura Telecom,UN,34755.63,21593.94,1
+P0043,Estrutura Telecom 43,Estruturas,Estrutura Telecom,UN,18508.73,9843.25,1
+P0044,Estrutura Telecom 44,Estruturas,Estrutura Telecom,UN,61640.63,38826.06,1
+P0045,Estrutura Telecom 45,Estruturas,Estrutura Telecom,UN,54860.59,33583.61,1
+P0046,Estrutura Telecom 46,Estruturas,Estrutura Telecom,UN,12222.68,8125.3,1
+P0047,Estrutura Telecom 47,Estruturas,Estrutura Telecom,UN,11055.72,6128.35,1
+P0048,Estrutura Telecom 48,Estruturas,Estrutura Telecom,UN,40081.86,23643.57,1
+P0049,Instalação 49,Serviços,Instalação,UN,17905.73,9798.8,1
+P0050,Instalação 50,Serviços,Instalação,UN,14348.87,9462.41,1
+P0051,Instalação 51,Serviços,Instalação,UN,14756.48,8439.35,1
+P0052,Instalação 52,Serviços,Instalação,UN,10599.87,6610.28,1
+P0053,Manutenção 53,Serviços,Manutenção,UN,9362.18,6720.53,1
+P0054,Manutenção 54,Serviços,Manutenção,UN,17845.48,10533.07,1
+P0055,Manutenção 55,Serviços,Manutenção,UN,12125.92,8005.72,1
+P0056,Manutenção 56,Serviços,Manutenção,UN,13971.38,10310.12,1
+P0057,Engenharia 57,Serviços,Engenharia,UN,5720.71,3252.43,1
+P0058,Engenharia 58,Serviços,Engenharia,UN,12736.64,7083.14,1
+P0059,Engenharia 59,Serviços,Engenharia,UN,5194.11,2790.61,1
+P0060,Engenharia 60,Serviços,Engenharia,UN,2541.47,1584.9,1

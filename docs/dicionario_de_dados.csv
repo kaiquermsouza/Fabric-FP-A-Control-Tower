@@ -1,0 +1,9 @@
+﻿Pasta/Arquivo,Grão,Finalidade
+sales/sales_YYYY_MM.csv,Uma linha por item de nota fiscal,"Receita realizada, volume, preço, descontos, COGS e margem"
+fact_sales_budget.csv,Mês e categoria,"Budget de receita, volume, COGS e margem"
+fact_opex_actual.csv,"Mês, centro de custo e conta",Despesas operacionais realizadas
+fact_opex_budget.csv,"Mês, centro de custo e conta",Budget de despesas operacionais
+dim_customer.csv,Cliente,"Segmento, canal, região e estado"
+dim_product.csv,Produto,"Categoria, subcategoria, preço e custo padrão"
+dim_cost_center.csv,Centro de custo,Departamento e gestor
+dim_account.csv,Conta contábil,Descrição e grupo da conta

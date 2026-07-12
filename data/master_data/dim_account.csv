@@ -1,0 +1,9 @@
+﻿account_id,account_name,account_group
+610100,Personnel Expenses,OPEX
+610200,Freight and Logistics,OPEX
+610300,IT and Software,OPEX
+610400,Consulting Services,OPEX
+610500,Travel and Expenses,OPEX
+610600,Facilities,OPEX
+610700,Marketing,OPEX
+610800,Other Operating Expenses,OPEX

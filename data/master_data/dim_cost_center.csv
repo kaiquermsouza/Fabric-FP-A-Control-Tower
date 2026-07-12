@@ -1,0 +1,11 @@
+﻿cost_center_id,cost_center_name,department,manager
+CC001,Vendas Sudeste,Commercial,Gestor 01
+CC002,Vendas Sul,Commercial,Gestor 02
+CC003,Vendas Norte,Commercial,Gestor 03
+CC004,Produção,Operations,Gestor 04
+CC005,Qualidade,Operations,Gestor 05
+CC006,Logística,Operations,Gestor 06
+CC007,Financeiro,G&A,Gestor 07
+CC008,RH,G&A,Gestor 08
+CC009,TI,G&A,Gestor 09
+CC010,Jurídico,G&A,Gestor 10
